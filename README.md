@@ -25,7 +25,7 @@ Web clipper for your self-hosted [Outline](https://www.getoutline.com) wiki. Sav
 
 To the Outline address you entered yourself, and only over HTTPS (plain `http://` is accepted only for `localhost`, `127.0.0.1` and `::1`). Nowhere else. No vendor server, no analytics, no telemetry. OutClip asks for access to your Outline address only, not to the web at large, and it asks when you connect, not when you install.
 
-The one exception is a licence: if you enter a key, OutClip sends the key, an activation id and a device name to [Polar](https://polar.sh) (`api.polar.sh`), the seller, to check it. By default that happens every three days; in the options you can turn the automatic check off, and then it happens only when you press “Check again”. In Firefox you are asked first. No page content ever goes to Polar.
+The one exception is a licence: if you enter a key, OutClip sends the key, an activation id and a device name to [Polar](https://polar.sh) (`api.polar.sh`), the seller, to check it. By default that happens every three days; in the options you can turn the automatic check off, and then it happens only when you press “Check again”. In Firefox you are asked first. No page content ever goes to Polar. Only OutClip licence keys are accepted, and if Polar is busy or unreachable, your licence stays active during a grace period.
 
 ## Price
 
